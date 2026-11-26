@@ -28,23 +28,23 @@ backgroundjobhistory, count: 0
 blockentry, count: 0
 blockentrylist, count: 28
 browser, count: 0
-compactedtags, count: 4643
+compactedtags, count: 4652
 configurationentry, count: 1
 credentials, count: 0
 dataexport, count: 0
 domains, count: 0
-entrycompactedtags, count: 20280
+entrycompactedtags, count: 20294
 entryrules, count: 16
-entrytransitionhistory, count: 1947
-entryvisithistory, count: 1687
+entrytransitionhistory, count: 2098
+entryvisithistory, count: 1716
 gateway, count: 82
 keywords, count: 0
-linkdatamodel, count: 49829
+linkdatamodel, count: 49867
 modelfiles, count: 0
 readlater, count: 0
 searchhistory, count: 0
 searchview, count: 13
-socialdata, count: 36422
+socialdata, count: 36431
 sourcecategories, count: 0
 sourcedatamodel, count: 0
 sourceoperationaldata, count: 0
@@ -58,6 +58,7 @@ userentrytransitionhistory, count: 0
 userentryvisithistory, count: 0
 usersearchhistory, count: 0
 usertags, count: 0
+uservotes, count: 0
 ```
 
 # Other awesome databases
