@@ -87,6 +87,7 @@ https://github.com/tinyhumansai/openhuman
 https://github.com/harry0703/MoneyPrinterTurbo
 https://github.com/addyosmani/agent-skills
 https://github.com/obra/superpowers
+https://github.com/mattpocock/skills
 https://github.com/QwenLM/Qwen
 https://github.com/MoonshotAI/Kimi-K3
 https://github.com/tashfeenahmed/freellmapi
@@ -144,7 +145,6 @@ https://github.com/luongnv89/claude-howto
 https://github.com/alishahryar1/free-claude-code
 https://github.com/janhq/jan
 https://github.com/anthropics/skills
-https://github.com/mattpocock/skills
 https://github.com/hesreallyhim/awesome-claude-code
 https://github.com/garrytan/gbrain
 https://github.com/ZhuLinsen/daily_stock_analysis
@@ -285,6 +285,7 @@ https://github.com/kepano/obsidian-skills
 https://github.com/coreyhaines31/marketingskills
 https://github.com/vercel-labs/skills
 https://github.com/hardikpandya/stop-slop
+https://github.com/QwenLM/qwen-code
 https://github.com/multica-ai/multica
 https://github.com/github/copilot-cli
 https://github.com/crewAIInc/crewAI
@@ -312,6 +313,13 @@ https://github.com/hacksider/Deep-Live-Cam
 https://github.com/AlexsJones/llmfit
 https://github.com/openai/codex-security
 https://github.com/open-jarvis/OpenJarvis
+https://github.com/andrewyng/openworker
+https://github.com/JCodesMore/ai-website-cloner-template
+https://github.com/fastai/fastbook
+https://github.com/facebookresearch/segment-anything
+https://github.com/ComposioHQ/awesome-claude-skills
+https://github.com/elementalsouls/Claude-BugHunter
+https://github.com/cathrynlavery/diagram-design
 https://eleuther.ai
 https://aichallenge.org
 https://theaigames.com
@@ -384,7 +392,6 @@ https://github.com/vercel-labs/agent-desktop
 https://github.com/open-gsd/gsd-core
 https://github.com/THU-MAIC/OpenMAIC
 https://github.com/agent0ai/agent-zero
-https://github.com/QwenLM/qwen-code
 https://github.com/ConardLi/garden-skills
 https://github.com/huginn/huginn
 https://github.com/openinterpreter/openinterpreter
@@ -410,12 +417,16 @@ https://github.com/AI4Finance-Foundation/FinGPT
 https://github.com/amosblomqvist/learnharness
 https://github.com/shadcn/improve
 https://github.com/google/elephant-goldfish-model
+https://github.com/openvinotoolkit/openvino
+https://github.com/turnstonelabs/turnstone
+https://github.com/QwenLM/Qwen3
 https://byhand.ai
 https://osworld-v1.xlang.ai
 https://github.com/aaif-goose/goose
 https://github.com/FareedKhan-dev/kimi-k3-in-c
 https://github.com/langchain-ai/rag-from-scratch
 https://github.com/HKUDS/Vibe-Trading
+https://github.com/yc-software/qm
 https://leonardo.ai
 https://youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
 https://youtube.com/channel/UC_RovKmk0OCbuZjA8f08opw
@@ -433,6 +444,8 @@ https://github.com/windmill-labs/windmill
 https://github.com/yihui-dev/awesome-opus5-5-videos
 https://github.com/neuml/txtai
 https://github.com/UFund-Me/Qbot
+https://github.com/chatwoot/chatwoot
+https://github.com/wonderwhy-er/DesktopCommanderMCP
 https://stability.ai
 https://aiva.ai
 https://reddit.com/r/aiMusic
@@ -507,6 +520,8 @@ https://reddit.com/r/FacebookAIslop
 https://github.com/microsoft/autogen
 https://github.com/alibaba/spring-ai-alibaba
 https://github.com/anthropics/claude-quickstarts
+https://youtube.com/channel/UCAwT-7B6StW_xzXPku6v7MQ
+https://hyperframes.studio
 https://superhuman.ai
 https://seekr.com
 https://github.com/magnitudedev/magnitude

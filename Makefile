@@ -7,7 +7,7 @@ SOURCE_FILE = internet.db
 
 # Rule to create a zip archive split into 50MB parts
 
-filter:
+filter:  lists
 	poetry run python dbupdate.py --db internet.db --trunc-no-users --delete-redundant --trunc-search-data --truncate-table domains --trunc-configuration --trunc-dynamic-data --obfuscate --truncate-table sourcedatamodel
 	poetry run python dbupdate.py --db internet.db --truncate-table sourcecategories
 	poetry run python dbupdate.py --db internet.db --truncate-table sourcesubcategories
@@ -34,7 +34,7 @@ clean:
 server:
 	python3 -m http.server 8000
 
-summary: lists
+summary:
 	poetry run python dbanalyzer.py --tables --db $(SOURCE_FILE)
 
 lists: list-github list-github-ai list-reddit list-youtube list-rss-youtube list-rss-youtube-links list-awesome-links list-ai
